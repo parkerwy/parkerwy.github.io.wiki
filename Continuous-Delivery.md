@@ -11,6 +11,17 @@
 > necks can be identified, optimized, and removed. This leads to a delivery process 
 > which is not only faster but also safer.
 
+####
+
+> you should be able to deploy the same binaries to every environment so you can 
+> ensure that the thing that you release is the same thing that you tested. 
+
+####
+
+> It is essential to use the same process to deploy to every environment, whether
+> a developer or analyst’s workstation, a testing environment, or production, in
+> order to ensure that the build and deployment process is tested effectively. 
+
 ### Testing Nonfunctional Requirements
 
 >   A similar strategy can be useful for protecting known performance hot spots 
