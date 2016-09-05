@@ -17,3 +17,7 @@
 ### Deploying and Releasing Applications
 
 > Use the same process to deploy to every environment, including production.
+
+####
+
+> It should then be possible to choose one of these builds and press a button to have it deployed. This process is known as promotion. Promoting builds at the press of a button is what turns the deployment pipeline into a pull system, giving everybody involved in the delivery process the ability to manage their own work.
