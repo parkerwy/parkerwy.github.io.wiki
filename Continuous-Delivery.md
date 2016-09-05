@@ -1,6 +1,3 @@
-
-# Continuous Delivery
-
 ### Anatomy of the Deployment Pipeline
 
 > What we end up with is (in lean parlance) a pull system. Testing teams deploy
