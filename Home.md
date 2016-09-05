@@ -1,3 +1,5 @@
 ### Reading Notes
 
-[Big Data]
+[Continuous Delivery](Continuous Delivery)
+
+[Big Data](Big Data)
