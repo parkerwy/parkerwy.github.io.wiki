@@ -25,3 +25,7 @@
 ####
 
 > The person or team doing the testing should have a way to select which version of the application they want to deploy into their testing environment.
+
+####
+
+> In the case of service-oriented architectures and componentized applications, all the services or components forming the application need to be promoted together.
