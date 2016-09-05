@@ -21,3 +21,7 @@
 ####
 
 > It should then be possible to choose one of these builds and press a button to have it deployed. This process is known as promotion. Promoting builds at the press of a button is what turns the deployment pipeline into a pull system, giving everybody involved in the delivery process the ability to manage their own work.
+
+####
+
+> The person or team doing the testing should have a way to select which version of the application they want to deploy into their testing environment.
