@@ -29,3 +29,15 @@
 ####
 
 > In the case of service-oriented architectures and componentized applications, all the services or components forming the application need to be promoted together.
+
+####
+
+> The People Who Do the Deployment Should Be Involved in Creating the Deployment Process.
+
+> Often, deployment teams are asked to deploy systems that they have not had any hand in developing. They are given a CD and a sheaf of photocopied papers, with vague instructions like “Install SQL Server.”
+
+> Things Go Better When Development and Operations Are Friends.
+
+### Managing Infrastructure and Environments
+
+> Middleware, whether web servers, messaging systems, or commercial off-the-shelf software (COTS), can be decomposed into three parts: binaries, configuration, and data. The three have different lifecycles which makes it important to treat them independently.
