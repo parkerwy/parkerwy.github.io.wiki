@@ -43,3 +43,7 @@
 > Middleware, whether web servers, messaging systems, or commercial off-the-shelf software (COTS), can be decomposed into three parts: binaries, configuration, and data. The three have different lifecycles which makes it important to treat them independently.
 
 > In our view, no technology can be considered genuinely enterprise ready unless it is capable of being deployed and configured in an automated way. If you can’t keep vital configuration information in versioned storage and thus manage changes to in a controlled manner, the technology will become an obstacle to delivering high-quality results.
+
+### Managing Data
+
+> However, unlike commit tests, we do not recommend using application code or database dumps to put the application into the correct initial state for the test. Instead, in keeping with the system-level nature of the tests, we recommend using the application’s API to put it into the correct state.
