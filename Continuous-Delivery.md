@@ -47,3 +47,13 @@
 ### Managing Data
 
 > However, unlike commit tests, we do not recommend using application code or database dumps to put the application into the correct initial state for the test. Instead, in keeping with the system-level nature of the tests, we recommend using the application’s API to put it into the correct state.
+
+### Managing Components and Dependencies
+
+#### Hide New Functionality Until It Is Finished
+
+> Writing software in this way requires a certain amount of planning, careful architecture, and disciplined development.
+
+#### Branch by Abstraction
+
+> This pattern is an alternative to branching when you need to make a large-scale change to an application. Instead of branching, an abstraction layer is created over the piece to be changed. A new implementation is then created in parallel with the existing implementation, and then when it is complete, the original implementation and (optionally) the abstraction layer are removed.
