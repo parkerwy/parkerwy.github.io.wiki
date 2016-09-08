@@ -57,3 +57,7 @@
 #### Branch by Abstraction
 
 > This pattern is an alternative to branching when you need to make a large-scale change to an application. Instead of branching, an abstraction layer is created over the piece to be changed. A new implementation is then created in parallel with the existing implementation, and then when it is complete, the original implementation and (optionally) the abstraction layer are removed.
+
+#### Pipeline Dependencies Graph
+
+> All of the triggers are automatic, with the exception of deployments to the manual testing and production environments, which are generally manually authorized. 
