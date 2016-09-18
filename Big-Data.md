@@ -8,3 +8,9 @@
 ####
 
 > In the era of big data, the three core strategies long used to ensure privacy - individual notice and consent, opting out, and anonymization - have lost much of their effectiveness.
+
+####
+
+> Big data will require a new group of people to take on this role. Perhaps they will be called “algorithmists.” They could take two forms - independent entities to monitor firms from outside, and employees or departments to monitor them from within - just as companies have in-house accountants as well as outside auditors who review their finances.
+
+> These new professionals would be experts in the areas of computer science, mathematics, and statistics; they would act as reviewers of big-data analyses and predictions.
